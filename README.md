@@ -1,11 +1,14 @@
+<div align="center">
+
 <br />
 
-<h1 align="center">Hunter Hall</h1>
-<p align="center">Software, thoughtfully made.</p>
+# Hunter Hall
+
+Software, thoughtfully made.
 <br />
-<p align="center">
-  <a href="https://github.com/HunterGHall/vinyl"><b>vinyl</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/HunterGHall/jarvis"><b>jarvis</b></a>
-</p>
+
+[**vinyl**](https://github.com/HunterGHall/vinyl) &nbsp;·&nbsp; [**jarvis**](https://github.com/HunterGHall/jarvis)
+
 <br />
+
+</div>
