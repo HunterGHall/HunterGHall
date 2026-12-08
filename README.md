@@ -1,14 +1,12 @@
 <div align="center">
 
-<br />
-
 # Hunter Hall
 
-Software, thoughtfully made.
-<br />
+<sub>Software, thoughtfully made.</sub>
 
-[**vinyl**](https://github.com/HunterGHall/vinyl) &nbsp;·&nbsp; [**jarvis**](https://github.com/HunterGHall/jarvis)
+<br /><br />
 
-<br />
+<img src="https://img.shields.io/github/followers/HunterGHall?style=flat-square&label=followers&color=555" />
+<img src="https://img.shields.io/github/stars/HunterGHall?affiliations=OWNER&style=flat-square&label=stars&color=555" />
 
 </div>
