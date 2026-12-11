@@ -1,7 +1,7 @@
 ```python
 class HunterHall:
     quote = {
-        "text": "I'm good at reading people. My secret? I look for the worst in them.",
+        "text": "That's the thing about deletion. It's not always permanent.",
         "source": "Mr. Robot",
     }
     languages = ["C", "Python"]
